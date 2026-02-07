@@ -1,0 +1,65 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Online Registration Form</h1>
+        <form id="registrationForm" onsubmit="handleSubmit(event)">
+            <label for="name">Student Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for =" Name">Father Name:</label>
+            <input type="text" id="name" name="name" requried>
+
+            <label for =" Name">Mother Name:</label>
+            <input type="text" id="name" name="name" requried>
+
+            <label for =" Name">BOD:</label>
+            <input type="text" id="name" name="name" requried>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="phone">state:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+           <label for =" Name">city:</label>
+            <input type="text" id="name" name="name" requried>
+ 
+
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" required></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <div id="confirmationMessage" class="hidden">
+            <h2>Registration Successful!</h2>
+            <div id="displayDetails">
+                <h3>Details Entered:</h3>
+                <p><strong>Student Name:</strong> <span id="displayName"></span></p>
+                <p><strong>Father Name:</strong> <span id="displayName"></span></p>
+                <p><strong>BOD:</strong> <span id="displayName"></span></p>
+                <p><strong>Email:</strong> <span id="displayEmail"></span></p>
+                <p><strong>Phone Number:</strong> <span id="displayPhone"></span></p>
+                <p><strong>State:</strong> <span id="displayName"></span></p>
+                <p><strong>city:</strong> <span id="displayName"></span></p>
+                <p><strong>Address:</strong> <span id="displayAddress"></span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Calculator</title></head>
+<body>
+    <h1>Calculator</h1>
+    <input id="num1" type="number" placeholder="First number">
+    <input id="num2" type="number" placeholder="Second number">
+    <select id="op"><option>+</option><option>-</option><option>*</option><option>/</option></select>
+    <button onclick="r.innerText=op.value==='/'&&+num2.value===0?'Error':eval(+num1.value+op.value+num2.value)">=</button>
+    <div id="r"></div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <title>jQuery Example</title>
+</head>
+<body style="font-family:sans-serif;background:#f4f7f6;margin:0;display:flex;justify-content:center;align-items:center;height:100vh;">
+    <div style="text-align:center;background:white;padding:20px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+        <p id="paragraph">This is a paragraph.</p>
+        <ul id="list" style="list-style:none;padding:0;"><li>Item 1</li><li>Item 2</li></ul>
+        <div id="box" style="width:100px;height:100px;background:#007bff;color:white;line-height:100px;text-align:center;margin:10px auto;border-radius:8px;">Animate</div>
+        <button id="appendButton" style="padding:10px 20px;background:#007bff;color:white;border:none;border-radius:5px;">Append</button>
+        <button id="animateButton" style="padding:10px 20px;background:#007bff;color:white;border:none;border-radius:5px;">Animate</button>
+    </div>
+    <script>
+        $(function () {
+            $("#appendButton").click(() => $("#paragraph").append(" Appended.").next("#list").append("<li>New Item</li>"));
+            $("#animateButton").click(() => $("#box").stop(true).animate({width:"200px",height:"200px",opacity:0.5},1000).css("background","green"));
+        });
+    </script>
+</body>
+</html>
